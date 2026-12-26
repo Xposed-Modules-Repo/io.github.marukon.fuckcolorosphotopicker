@@ -1,0 +1,1 @@
+将 ColorOS 17 强制接管的一加/OPPO 系统相册选图请求，重定向到 Android 原生照片选择器 (com.android.photopicker)、Google 相册 (com.google.android.apps.photos) 或 每次弹窗选择。

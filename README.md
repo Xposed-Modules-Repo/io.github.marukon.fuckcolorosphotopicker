@@ -4,7 +4,7 @@
 
 - 包名：`io.github.marukon.fuckcolorosphotopicker`
 - 代码仓库：`https://github.com/Marukon/fuckcolorosphotopicker`
-- 发布仓库：`[https://github.com/Marukon/fuckcolorosphotopicker](https://github.com/Xposed-Modules-Repo/io.github.marukon.fuckcolorosphotopicker)`
+- 发布仓库：`https://github.com/Xposed-Modules-Repo/io.github.marukon.fuckcolorosphotopicker`
 - 作用域：见 [SCOPE](SCOPE)（`com.android.photopicker`、`io.github.marukon.fuckcolorosphotopicker`）
 
 ## 核心原理

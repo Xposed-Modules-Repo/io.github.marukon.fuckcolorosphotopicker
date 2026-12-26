@@ -3,7 +3,8 @@
 基于现代 **LibXposed API 102** 的 ColorOS 17 照片选择器重定向模块（零后台、无需 `WRITE_SECURE_SETTINGS` 权限、无需重启系统）。
 
 - 包名：`io.github.marukon.fuckcolorosphotopicker`
-- 仓库：`https://github.com/Marukon/fuckcolorosphotopicker`
+- 代码仓库：`https://github.com/Marukon/fuckcolorosphotopicker`
+- 发布仓库：`[https://github.com/Marukon/fuckcolorosphotopicker](https://github.com/Xposed-Modules-Repo/io.github.marukon.fuckcolorosphotopicker)`
 - 作用域：见 [SCOPE](SCOPE)（`com.android.photopicker`、`io.github.marukon.fuckcolorosphotopicker`）
 
 ## 核心原理

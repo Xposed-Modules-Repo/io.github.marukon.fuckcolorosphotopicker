@@ -1,4 +1,7 @@
 [
+  "system",
+  "android",
   "com.android.photopicker",
+  "com.coloros.filemanager",
   "io.github.marukon.fuckcolorosphotopicker"
 ]
